@@ -1,0 +1,24 @@
+.navbar-brand{
+    color: #ff7200;
+    font-size: 25px;
+    font-family: Arial;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+}
+.navbar-brand:hover{
+    color:#000000;
+    transition: color 0.4s ease;
+}
+.nav-link{
+    color: #000000;
+}
+.nav-link:hover{
+    color: #ff7200;
+}
+.navbar-nav .nav-link.active{
+    color:blue;
+}
+.navbar-nav .nav-link.active:hover{
+    color: #ff7200;
+}
